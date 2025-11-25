@@ -1,0 +1,3 @@
+E:/FM УП/Домашно/task3 pr/cmake-build-debug/CMakeFiles/task3_pr.dir
+E:/FM УП/Домашно/task3 pr/cmake-build-debug/CMakeFiles/edit_cache.dir
+E:/FM УП/Домашно/task3 pr/cmake-build-debug/CMakeFiles/rebuild_cache.dir
